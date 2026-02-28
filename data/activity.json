@@ -1,0 +1,902 @@
+[
+  {
+    "id": "mm6yuu5tg5qeh",
+    "guild_id": "1157067545350770688",
+    "guild_name": "المسلمين",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_play",
+    "details": "Playing: الشيخ سعد الغامدي - سورة البقرة (النسخة الأصلية)  | Sheikh Saad Al Ghamdi - Surat Al Baqarah",
+    "timestamp": "2026-02-28T23:42:44.273Z"
+  },
+  {
+    "id": "mm6yuto6dpb9a",
+    "guild_id": "1157067545350770688",
+    "guild_name": "Dashboard",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_skip",
+    "details": "Skipped via dashboard",
+    "timestamp": "2026-02-28T23:42:43.638Z"
+  },
+  {
+    "id": "mm6yushimxrn6",
+    "guild_id": "1157067545350770688",
+    "guild_name": "Dashboard",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "playlist_play",
+    "details": "Playing playlist: قران (2 songs)",
+    "timestamp": "2026-02-28T23:42:42.102Z"
+  },
+  {
+    "id": "mm6xxrao5qqhp",
+    "guild_id": "1157067545350770688",
+    "guild_name": "المسلمين",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_play",
+    "details": "Playing: Unknown Title",
+    "timestamp": "2026-02-28T23:17:00.912Z"
+  },
+  {
+    "id": "mm6xxqshkvsm1",
+    "guild_id": "1157067545350770688",
+    "guild_name": "Dashboard",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_skip",
+    "details": "Skipped via dashboard",
+    "timestamp": "2026-02-28T23:17:00.257Z"
+  },
+  {
+    "id": "mm6xxkx46qpse",
+    "guild_id": "1157067545350770688",
+    "guild_name": "المسلمين",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added via dashboard: Unknown Title",
+    "timestamp": "2026-02-28T23:16:52.648Z"
+  },
+  {
+    "id": "mm6w7old51j0x",
+    "guild_id": "1157067545350770688",
+    "guild_name": "المسلمين",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_play",
+    "details": "Playing: Unknown Title",
+    "timestamp": "2026-02-28T22:28:44.737Z"
+  },
+  {
+    "id": "mm6w7ohd1jyaq",
+    "guild_id": "1157067545350770688",
+    "guild_name": "المسلمين",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: Unknown Title",
+    "timestamp": "2026-02-28T22:28:44.593Z"
+  },
+  {
+    "id": "mm6w7ohcssnbx",
+    "guild_id": "1157067545350770688",
+    "guild_name": "المسلمين",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined ⛓️〢rocket league・1",
+    "timestamp": "2026-02-28T22:28:44.592Z"
+  },
+  {
+    "id": "mm6w7eb1hq20r",
+    "guild_id": "global",
+    "guild_name": "Dashboard",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "login",
+    "details": "Logged into dashboard",
+    "timestamp": "2026-02-28T22:28:31.405Z"
+  },
+  {
+    "id": "mm6w4dwd1uf4a",
+    "guild_id": "1157067545350770688",
+    "guild_name": "المسلمين",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "queue_stop",
+    "details": "Stopped playback and cleared 1 songs",
+    "timestamp": "2026-02-28T22:26:10.909Z"
+  },
+  {
+    "id": "mm6w3p2uymlvj",
+    "guild_id": "1157067545350770688",
+    "guild_name": "المسلمين",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_play",
+    "details": "Playing: Rocket league",
+    "timestamp": "2026-02-28T22:25:38.742Z"
+  },
+  {
+    "id": "mm6w3p0f0p4b0",
+    "guild_id": "1157067545350770688",
+    "guild_name": "المسلمين",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: Rocket league",
+    "timestamp": "2026-02-28T22:25:38.655Z"
+  },
+  {
+    "id": "mm6w3p0ed19kz",
+    "guild_id": "1157067545350770688",
+    "guild_name": "المسلمين",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined ⛓️〢rocket league・1",
+    "timestamp": "2026-02-28T22:25:38.654Z"
+  },
+  {
+    "id": "mm6w2408kcuev",
+    "guild_id": "1157067545350770688",
+    "guild_name": "المسلمين",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_play",
+    "details": "Playing: بداية منوب#2 قدوم لوفي",
+    "timestamp": "2026-02-28T22:24:24.776Z"
+  },
+  {
+    "id": "mm6w23p1wrvwc",
+    "guild_id": "1157067545350770688",
+    "guild_name": "المسلمين",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: بداية منوب#2 قدوم لوفي",
+    "timestamp": "2026-02-28T22:24:24.373Z"
+  },
+  {
+    "id": "mm6w23p097x5p",
+    "guild_id": "1157067545350770688",
+    "guild_name": "المسلمين",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined ⛓️〢rocket league・1",
+    "timestamp": "2026-02-28T22:24:24.372Z"
+  },
+  {
+    "id": "mm6w1chlwxv6g",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 4 servers",
+    "timestamp": "2026-02-28T22:23:49.113Z"
+  },
+  {
+    "id": "mm6uum2uly3u1",
+    "guild_id": "global",
+    "guild_name": "Dashboard",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "login",
+    "details": "Logged into dashboard",
+    "timestamp": "2026-02-28T21:50:35.334Z"
+  },
+  {
+    "id": "mm6uu4rrn89jq",
+    "guild_id": "1157067545350770688",
+    "guild_name": "المسلمين",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_play",
+    "details": "Playing: رجعه...يمكن ? 🔥🔥🔥",
+    "timestamp": "2026-02-28T21:50:12.903Z"
+  },
+  {
+    "id": "mm6uu4m2n1yb3",
+    "guild_id": "1157067545350770688",
+    "guild_name": "المسلمين",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: رجعه...يمكن ? 🔥🔥🔥",
+    "timestamp": "2026-02-28T21:50:12.698Z"
+  },
+  {
+    "id": "mm6uu4m1qgu4g",
+    "guild_id": "1157067545350770688",
+    "guild_name": "المسلمين",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined ⛓️〢rocket league・1",
+    "timestamp": "2026-02-28T21:50:12.697Z"
+  },
+  {
+    "id": "mm6usvk91u0wj",
+    "guild_id": "1157067545350770688",
+    "guild_name": "المسلمين",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "guild_join",
+    "details": "Bot joined server: المسلمين (41 members)",
+    "timestamp": "2026-02-28T21:49:14.313Z"
+  },
+  {
+    "id": "mm6uqlqcbam1i",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 3 servers",
+    "timestamp": "2026-02-28T21:47:28.260Z"
+  },
+  {
+    "id": "mm2myk84su5u7",
+    "guild_id": "global",
+    "guild_name": "Dashboard",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "login",
+    "details": "Logged into dashboard",
+    "timestamp": "2026-02-25T22:58:37.924Z"
+  },
+  {
+    "id": "mm2k3fjqgky07",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 3 servers",
+    "timestamp": "2026-02-25T21:38:26.294Z"
+  },
+  {
+    "id": "mm18geln65hzh",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "queue_end",
+    "details": "Queue finished",
+    "timestamp": "2026-02-24T23:24:50.027Z"
+  },
+  {
+    "id": "mm18cvuxspmgi",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_play",
+    "details": "Playing: JVKE - this is what heartbreak feels like (world's most dangerous music video)",
+    "timestamp": "2026-02-24T23:22:05.769Z"
+  },
+  {
+    "id": "mm18cvd6du1rt",
+    "guild_id": "1372692162214363198",
+    "guild_name": "Dashboard",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_skip",
+    "details": "Skipped via dashboard",
+    "timestamp": "2026-02-24T23:22:05.130Z"
+  },
+  {
+    "id": "mm18ao1mio71l",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_play",
+    "details": "Playing: JVKE - golden hour (official music video)",
+    "timestamp": "2026-02-24T23:20:22.330Z"
+  },
+  {
+    "id": "mm18anioxa547",
+    "guild_id": "1372692162214363198",
+    "guild_name": "Dashboard",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_skip",
+    "details": "Skipped via dashboard",
+    "timestamp": "2026-02-24T23:20:21.648Z"
+  },
+  {
+    "id": "mm18ajo3ftwid",
+    "guild_id": "1372692162214363198",
+    "guild_name": "Dashboard",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "playlist_play",
+    "details": "Playing playlist: Ilyasify (2 songs)",
+    "timestamp": "2026-02-24T23:20:16.659Z"
+  },
+  {
+    "id": "mm18a6clmjr5a",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_play",
+    "details": "Playing: JVKE - this is what heartbreak feels like (world's most dangerous music video)",
+    "timestamp": "2026-02-24T23:19:59.397Z"
+  },
+  {
+    "id": "mm18a66ah686f",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: JVKE - this is what heartbreak feels like (world's most dangerous music video)",
+    "timestamp": "2026-02-24T23:19:59.170Z"
+  },
+  {
+    "id": "mm18a669evc7s",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined General",
+    "timestamp": "2026-02-24T23:19:59.169Z"
+  },
+  {
+    "id": "mm1860i1tb0bo",
+    "guild_id": "global",
+    "guild_name": "Dashboard",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "login",
+    "details": "Logged into dashboard",
+    "timestamp": "2026-02-24T23:16:45.193Z"
+  },
+  {
+    "id": "mm1857nk57tpl",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 3 servers",
+    "timestamp": "2026-02-24T23:16:07.808Z"
+  },
+  {
+    "id": "mm183qtn97bb3",
+    "guild_id": "global",
+    "guild_name": "Dashboard",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "login",
+    "details": "Logged into dashboard",
+    "timestamp": "2026-02-24T23:14:59.339Z"
+  },
+  {
+    "id": "mm18369m1zrv5",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 3 servers",
+    "timestamp": "2026-02-24T23:14:32.698Z"
+  },
+  {
+    "id": "mm17bjvpccbju",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "queue_stop",
+    "details": "Stopped playback and cleared 1 songs",
+    "timestamp": "2026-02-24T22:53:03.973Z"
+  },
+  {
+    "id": "mm17a5vy2mh1a",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_play",
+    "details": "Playing: JVKE - this is what heartbreak feels like (world's most dangerous music video)",
+    "timestamp": "2026-02-24T22:51:59.182Z"
+  },
+  {
+    "id": "mm17a5pjlyxgz",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: JVKE - this is what heartbreak feels like (world's most dangerous music video)",
+    "timestamp": "2026-02-24T22:51:58.951Z"
+  },
+  {
+    "id": "mm17a5phjc7wb",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined General",
+    "timestamp": "2026-02-24T22:51:58.949Z"
+  },
+  {
+    "id": "mm1772m9lgdze",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "queue_stop",
+    "details": "Stopped playback and cleared 1 songs",
+    "timestamp": "2026-02-24T22:49:34.977Z"
+  },
+  {
+    "id": "mm176b3dx9jjz",
+    "guild_id": "global",
+    "guild_name": "Dashboard",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "login",
+    "details": "Logged into dashboard",
+    "timestamp": "2026-02-24T22:48:59.305Z"
+  },
+  {
+    "id": "mm175dttobfx4",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_play",
+    "details": "Playing: JVKE - this is what heartbreak feels like (world's most dangerous music video)",
+    "timestamp": "2026-02-24T22:48:16.193Z"
+  },
+  {
+    "id": "mm175dndsfbx6",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: JVKE - this is what heartbreak feels like (world's most dangerous music video)",
+    "timestamp": "2026-02-24T22:48:15.961Z"
+  },
+  {
+    "id": "mm175dnc8lw66",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined General",
+    "timestamp": "2026-02-24T22:48:15.960Z"
+  },
+  {
+    "id": "mm174qwum9iy1",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 3 servers",
+    "timestamp": "2026-02-24T22:47:46.494Z"
+  },
+  {
+    "id": "mm172tvatk7qi",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "queue_stop",
+    "details": "Stopped playback and cleared 1 songs",
+    "timestamp": "2026-02-24T22:46:17.015Z"
+  },
+  {
+    "id": "mm17176cm30i3",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_play",
+    "details": "Playing: Unknown Title",
+    "timestamp": "2026-02-24T22:45:00.948Z"
+  },
+  {
+    "id": "mm17170ou9klp",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: Unknown Title",
+    "timestamp": "2026-02-24T22:45:00.744Z"
+  },
+  {
+    "id": "mm17170mao6bg",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined General",
+    "timestamp": "2026-02-24T22:45:00.742Z"
+  },
+  {
+    "id": "mm170w4ub7wtm",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 3 servers",
+    "timestamp": "2026-02-24T22:44:46.638Z"
+  },
+  {
+    "id": "mm16ybqmxj0qq",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: Nightcore - Rebirthing (Female Version) (Lyrics)",
+    "timestamp": "2026-02-24T22:42:46.894Z"
+  },
+  {
+    "id": "mm16ybqlhs8ns",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined General",
+    "timestamp": "2026-02-24T22:42:46.893Z"
+  },
+  {
+    "id": "mm16xuhxg439i",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: my secret channel...",
+    "timestamp": "2026-02-24T22:42:24.549Z"
+  },
+  {
+    "id": "mm16xuhwj2ix0",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined General",
+    "timestamp": "2026-02-24T22:42:24.548Z"
+  },
+  {
+    "id": "mm16xltm39iq3",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 3 servers",
+    "timestamp": "2026-02-24T22:42:13.306Z"
+  },
+  {
+    "id": "mm16tmpwb15yz",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "queue_end",
+    "details": "Queue finished",
+    "timestamp": "2026-02-24T22:39:07.844Z"
+  },
+  {
+    "id": "mm16tkigpzx6q",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_play",
+    "details": "Playing: my secret channel...",
+    "timestamp": "2026-02-24T22:39:04.984Z"
+  },
+  {
+    "id": "mm16tkfhkhh6t",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: my secret channel...",
+    "timestamp": "2026-02-24T22:39:04.877Z"
+  },
+  {
+    "id": "mm16tkfg9pyan",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined General",
+    "timestamp": "2026-02-24T22:39:04.876Z"
+  },
+  {
+    "id": "mm16tcpjl7x8s",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 3 servers",
+    "timestamp": "2026-02-24T22:38:54.871Z"
+  },
+  {
+    "id": "mm16qm2406802",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: my secret channel...",
+    "timestamp": "2026-02-24T22:36:47.020Z"
+  },
+  {
+    "id": "mm16qm23i3uh9",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined General",
+    "timestamp": "2026-02-24T22:36:47.019Z"
+  },
+  {
+    "id": "mm16qio1825at",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 3 servers",
+    "timestamp": "2026-02-24T22:36:42.625Z"
+  },
+  {
+    "id": "mm16l4dg5hph6",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: my secret channel...",
+    "timestamp": "2026-02-24T22:32:30.820Z"
+  },
+  {
+    "id": "mm16l4dfk78zs",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined General",
+    "timestamp": "2026-02-24T22:32:30.819Z"
+  },
+  {
+    "id": "mm16kqou8qm4h",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: JVKE - this is what heartbreak feels like (world's most dangerous music video)",
+    "timestamp": "2026-02-24T22:32:13.086Z"
+  },
+  {
+    "id": "mm16kqot65c8k",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined General",
+    "timestamp": "2026-02-24T22:32:13.085Z"
+  },
+  {
+    "id": "mm16kb3pt84h3",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 3 servers",
+    "timestamp": "2026-02-24T22:31:52.885Z"
+  },
+  {
+    "id": "mm16heyj8wfpl",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: JVKE - this is what heartbreak feels like (world's most dangerous music video)",
+    "timestamp": "2026-02-24T22:29:37.915Z"
+  },
+  {
+    "id": "mm16heyivnntv",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined General",
+    "timestamp": "2026-02-24T22:29:37.914Z"
+  },
+  {
+    "id": "mm16gtsntsznu",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 3 servers",
+    "timestamp": "2026-02-24T22:29:10.487Z"
+  },
+  {
+    "id": "mm16a05cyjkh9",
+    "guild_id": "global",
+    "guild_name": "Dashboard",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "login",
+    "details": "Logged into dashboard",
+    "timestamp": "2026-02-24T22:23:52.128Z"
+  },
+  {
+    "id": "mm168d2vxpu80",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 3 servers",
+    "timestamp": "2026-02-24T22:22:35.575Z"
+  },
+  {
+    "id": "mm165hu8ro9q3",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 3 servers",
+    "timestamp": "2026-02-24T22:20:21.776Z"
+  },
+  {
+    "id": "mm163fyhxfdt0",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 3 servers",
+    "timestamp": "2026-02-24T22:18:46.025Z"
+  },
+  {
+    "id": "mm161s378nmab",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 3 servers",
+    "timestamp": "2026-02-24T22:17:28.435Z"
+  },
+  {
+    "id": "mm15y4zw4rd8y",
+    "guild_id": "global",
+    "guild_name": "Dashboard",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "login",
+    "details": "Logged into dashboard",
+    "timestamp": "2026-02-24T22:14:38.540Z"
+  },
+  {
+    "id": "mm15xe3prthg4",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 3 servers",
+    "timestamp": "2026-02-24T22:14:03.685Z"
+  },
+  {
+    "id": "mm15uaissdk59",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: JVKE - this is what heartbreak feels like (world's most dangerous music video)",
+    "timestamp": "2026-02-24T22:11:39.076Z"
+  },
+  {
+    "id": "mm15uairfw3o7",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined General",
+    "timestamp": "2026-02-24T22:11:39.075Z"
+  },
+  {
+    "id": "mm15qr6ktaefm",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: JVKE - this is what heartbreak feels like (world's most dangerous music video)",
+    "timestamp": "2026-02-24T22:08:54.044Z"
+  },
+  {
+    "id": "mm15qr6ivcx6u",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined General",
+    "timestamp": "2026-02-24T22:08:54.042Z"
+  },
+  {
+    "id": "mm15qg0w0oo7u",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "song_add",
+    "details": "Added: JVKE - this is what heartbreak feels like (world's most dangerous music video)",
+    "timestamp": "2026-02-24T22:08:39.584Z"
+  },
+  {
+    "id": "mm15qg0vepruq",
+    "guild_id": "1372692162214363198",
+    "guild_name": "first ilyasify's server",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "voice_join",
+    "details": "Joined General",
+    "timestamp": "2026-02-24T22:08:39.583Z"
+  },
+  {
+    "id": "mm15ky69bqwjv",
+    "guild_id": "global",
+    "guild_name": "Dashboard",
+    "user_id": "724255418439696414",
+    "user_name": "ilyasify12",
+    "action": "login",
+    "details": "Logged into dashboard",
+    "timestamp": "2026-02-24T22:04:23.169Z"
+  },
+  {
+    "id": "mm15k0cwgd8cb",
+    "guild_id": "global",
+    "guild_name": "System",
+    "user_id": "1246102051335700602",
+    "user_name": "Music Bot V1#8640",
+    "action": "bot_start",
+    "details": "Bot started serving 3 servers",
+    "timestamp": "2026-02-24T22:03:39.345Z"
+  }
+]
